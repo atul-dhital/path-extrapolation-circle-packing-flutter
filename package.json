@@ -1,0 +1,28 @@
+{
+  "name": "technical-task-path-extrapolation-flutter",
+  "version": "1.0.0",
+  "description": "Interactive Flutter application for geometric path extrapolation with deterministic PCA reduction, Catmull-Rom spline generation, arc-length parameterization, edge-to-edge circle packing, and exact endpoint clipping.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atul-dhital/Technical-Task-Path-Extrapolation-Flutter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/atul-dhital/Technical-Task-Path-Extrapolation-Flutter/issues"
+  },
+  "homepage": "https://github.com/atul-dhital/Technical-Task-Path-Extrapolation-Flutter#readme",
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}
