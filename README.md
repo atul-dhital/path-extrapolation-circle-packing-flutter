@@ -207,3 +207,5 @@ Test coverage lives in [`test/geometry_test.dart`](test/geometry_test.dart), cov
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+**Last Updated:** 2026-12-18
